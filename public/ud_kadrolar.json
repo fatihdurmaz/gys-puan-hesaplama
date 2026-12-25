@@ -1,0 +1,4842 @@
+[
+  {
+    "id": 1,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 2,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "EĞİTİM DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 3,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "GÜVENLİK VE ACİL DURUMLAR KOORDİNASYON MERKEZİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 4,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İÇ GÜVENLİK STRATEJİLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 5,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 6,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 7,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SİVİL TOPLUMLA İLİŞKİLER GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 8,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "STRATEJİ GELİŞTİRME BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 9,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 10,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 11,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 12,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 13,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 14,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 15,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 16,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "STRATEJİ GELİŞTİRME BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 17,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İSTATİSTİKÇİ",
+    "unit": "EĞİTİM DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 18,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İSTATİSTİKÇİ",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 19,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İSTATİSTİKÇİ",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 20,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "İSTATİSTİKÇİ",
+    "unit": "STRATEJİ GELİŞTİRME BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 21,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 22,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 23,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "İÇ GÜVENLİK STRATEJİLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 24,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 25,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "PERSONEL GENEL MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 26,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "SİVİL TOPLUMLA İLİŞKİLER GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 27,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "STRATEJİ GELİŞTİRME BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 28,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 29,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "EĞİTİM DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 30,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "GÜVENLİK VE ACİL DURUMLAR KOORDİNASYON MERKEZİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 31,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "İLLER İDARESİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 32,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 13,
+    "reserveQuota": 13
+  },
+  {
+    "id": 33,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BİLGİ TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 34,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+    "quota": 8,
+    "reserveQuota": 8
+  },
+  {
+    "id": 35,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "EĞİTİM DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 36,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "GÜVENLİK VE ACİL DURUMLAR KOORDİNASYON MERKEZİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 37,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KAÇAKÇILIK İSTİHBARAT, HAREKAT VE BİLGİ TOPLAMA DAİRESİ BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 38,
+    "organizationType": "MERKEZ",
+    "city": "BAKANLIK MERKEZ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "NÜFUS VE VATANDAŞLIK İŞLERİ GENEL MÜDÜRLÜĞÜ",
+    "quota": 10,
+    "reserveQuota": 10
+  },
+  {
+    "id": 39,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ADANA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 40,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": "CEYHAN",
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "CEYHAN İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 41,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ADANA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 42,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ADANA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 43,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ADANA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 44,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "ADANA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 45,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ADANA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 46,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ADANA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 47,
+    "organizationType": "TAŞRA",
+    "city": "ADANA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ADANA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 48,
+    "organizationType": "TAŞRA",
+    "city": "ADIYAMAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ADIYAMAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 49,
+    "organizationType": "TAŞRA",
+    "city": "ADIYAMAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ADIYAMAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 50,
+    "organizationType": "TAŞRA",
+    "city": "AFYONKARAHİSAR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "AFYONKARAHİSAR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 51,
+    "organizationType": "TAŞRA",
+    "city": "AFYONKARAHİSAR",
+    "district": "SİNANPAŞA",
+    "title": "TEKNİKER",
+    "unit": "SİNANPAŞA İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 52,
+    "organizationType": "TAŞRA",
+    "city": "AFYONKARAHİSAR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "AFYONKARAHİSAR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 53,
+    "organizationType": "TAŞRA",
+    "city": "AFYONKARAHİSAR",
+    "district": "ŞUHUT",
+    "title": "TEKNİSYEN",
+    "unit": "ŞUHUT İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 54,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "AĞRI 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 55,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "AĞRI BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 56,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "AĞRI İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 57,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "AĞRI İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 58,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "AĞRI BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 59,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "AĞRI 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 60,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "AĞRI 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 61,
+    "organizationType": "TAŞRA",
+    "city": "AĞRI",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "AĞRI İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 62,
+    "organizationType": "TAŞRA",
+    "city": "AKSARAY",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "AKSARAY İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 63,
+    "organizationType": "TAŞRA",
+    "city": "AKSARAY",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "AKSARAY BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 64,
+    "organizationType": "TAŞRA",
+    "city": "AKSARAY",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "AKSARAY 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 65,
+    "organizationType": "TAŞRA",
+    "city": "AKSARAY",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "AKSARAY 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 66,
+    "organizationType": "TAŞRA",
+    "city": "AMASYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "AMASYA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 67,
+    "organizationType": "TAŞRA",
+    "city": "AMASYA",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "AMASYA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 68,
+    "organizationType": "TAŞRA",
+    "city": "AMASYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "AMASYA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 69,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ANKARA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 70,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ANKARA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 71,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ANKARA İL SİVİL TOPLUMLA İLİŞKİLER MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 72,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 73,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ANKARA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 74,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 75,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 76,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 77,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ANKARA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 78,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ANKARA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 79,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ANKARA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 80,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": "GÖLBAŞI",
+    "title": "PROGRAMCI",
+    "unit": "GÖLBAŞI İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 81,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": "KEÇİÖREN",
+    "title": "PROGRAMCI",
+    "unit": "KEÇİÖREN İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 82,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 83,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ANKARA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 84,
+    "organizationType": "TAŞRA",
+    "city": "ANKARA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ANKARA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 85,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ANTALYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 86,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ANTALYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 87,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ANTALYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 88,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": "MANAVGAT",
+    "title": "PROGRAMCI",
+    "unit": "MANAVGAT İLÇE NÜFUS MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 89,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ANTALYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 90,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ANTALYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 91,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ANTALYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 92,
+    "organizationType": "TAŞRA",
+    "city": "ANTALYA",
+    "district": "MANAVGAT",
+    "title": "TEKNİSYEN",
+    "unit": "MANAVGAT İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 93,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ARDAHAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 94,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ARDAHAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 95,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ARDAHAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 96,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ARDAHAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 97,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "SOSYAL ÇALIŞMACI",
+    "unit": "ARDAHAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 98,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ARDAHAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 99,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ARDAHAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 100,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ARDAHAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 101,
+    "organizationType": "TAŞRA",
+    "city": "ARDAHAN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ARDAHAN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 102,
+    "organizationType": "TAŞRA",
+    "city": "ARTVİN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ARTVİN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 103,
+    "organizationType": "TAŞRA",
+    "city": "ARTVİN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ARTVİN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 104,
+    "organizationType": "TAŞRA",
+    "city": "ARTVİN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ARTVİN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 105,
+    "organizationType": "TAŞRA",
+    "city": "ARTVİN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ARTVİN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 106,
+    "organizationType": "TAŞRA",
+    "city": "ARTVİN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ARTVİN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 107,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "AYDIN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 108,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "AYDIN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 109,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "AYDIN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 110,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 111,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 112,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 113,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 114,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "AYDIN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 115,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 116,
+    "organizationType": "TAŞRA",
+    "city": "AYDIN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "AYDIN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 117,
+    "organizationType": "TAŞRA",
+    "city": "BALIKESİR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "BALIKESİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 118,
+    "organizationType": "TAŞRA",
+    "city": "BALIKESİR",
+    "district": null,
+    "title": "SOSYAL ÇALIŞMACI",
+    "unit": "BALIKESİR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 119,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BARTIN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 120,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "BARTIN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 121,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "BARTIN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 122,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "BARTIN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 123,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BARTIN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 124,
+    "organizationType": "TAŞRA",
+    "city": "BARTIN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BARTIN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 125,
+    "organizationType": "TAŞRA",
+    "city": "BATMAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BATMAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 126,
+    "organizationType": "TAŞRA",
+    "city": "BATMAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BATMAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 127,
+    "organizationType": "TAŞRA",
+    "city": "BATMAN",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "BATMAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 128,
+    "organizationType": "TAŞRA",
+    "city": "BATMAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BATMAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 129,
+    "organizationType": "TAŞRA",
+    "city": "BAYBURT",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BAYBURT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 130,
+    "organizationType": "TAŞRA",
+    "city": "BAYBURT",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "BAYBURT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 131,
+    "organizationType": "TAŞRA",
+    "city": "BAYBURT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BAYBURT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 6,
+    "reserveQuota": 6
+  },
+  {
+    "id": 132,
+    "organizationType": "TAŞRA",
+    "city": "BİLECİK",
+    "district": null,
+    "title": "SOSYAL ÇALIŞMACI",
+    "unit": "BİLECİK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 133,
+    "organizationType": "TAŞRA",
+    "city": "BİLECİK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BİLECİK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 134,
+    "organizationType": "TAŞRA",
+    "city": "BİNGÖL",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "BİNGÖL BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 135,
+    "organizationType": "TAŞRA",
+    "city": "BİNGÖL",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "BİNGÖL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 136,
+    "organizationType": "TAŞRA",
+    "city": "BİNGÖL",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BİNGÖL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 137,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BİTLİS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 138,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "BİTLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 139,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "BİTLİS İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 140,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "BİTLİS İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 141,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BİTLİS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 142,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "BİTLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 143,
+    "organizationType": "TAŞRA",
+    "city": "BİTLİS",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BİTLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 6,
+    "reserveQuota": 6
+  },
+  {
+    "id": 144,
+    "organizationType": "TAŞRA",
+    "city": "BOLU",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BOLU BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 145,
+    "organizationType": "TAŞRA",
+    "city": "BOLU",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BOLU 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 146,
+    "organizationType": "TAŞRA",
+    "city": "BOLU",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BOLU İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 147,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "BURDUR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 148,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BURDUR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 149,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "BURDUR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 150,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "BURDUR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 151,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BURDUR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 152,
+    "organizationType": "TAŞRA",
+    "city": "BURDUR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "BURDUR İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 153,
+    "organizationType": "TAŞRA",
+    "city": "BURSA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "BURSA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 154,
+    "organizationType": "TAŞRA",
+    "city": "BURSA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "BURSA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 155,
+    "organizationType": "TAŞRA",
+    "city": "BURSA",
+    "district": "MUSTAFAKEMALPAŞA",
+    "title": "TEKNİSYEN",
+    "unit": "MUSTAFAKEMALPAŞA İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 156,
+    "organizationType": "TAŞRA",
+    "city": "ÇANAKKALE",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ÇANAKKALE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 157,
+    "organizationType": "TAŞRA",
+    "city": "ÇANKIRI",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ÇANKIRI BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 158,
+    "organizationType": "TAŞRA",
+    "city": "ÇANKIRI",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ÇANKIRI İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 159,
+    "organizationType": "TAŞRA",
+    "city": "ÇANKIRI",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ÇANKIRI 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 160,
+    "organizationType": "TAŞRA",
+    "city": "ÇORUM",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ÇORUM İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 161,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "DENİZLİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 162,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "DENİZLİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 163,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "DENİZLİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 164,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "DENİZLİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 165,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "DENİZLİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 166,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "DENİZLİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 167,
+    "organizationType": "TAŞRA",
+    "city": "DENİZLİ",
+    "district": "MERKEZEFENDİ",
+    "title": "TEKNİSYEN",
+    "unit": "MERKEZEFENDİ İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 168,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "DİYARBAKIR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 169,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "DİYARBAKIR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 170,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "DİYARBAKIR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 171,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "DİYARBAKIR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 172,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "DİYARBAKIR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 173,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "DİYARBAKIR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 174,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "DİYARBAKIR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 175,
+    "organizationType": "TAŞRA",
+    "city": "DİYARBAKIR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "DİYARBAKIR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 176,
+    "organizationType": "TAŞRA",
+    "city": "DÜZCE",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "DÜZCE İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 177,
+    "organizationType": "TAŞRA",
+    "city": "DÜZCE",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "DÜZCE İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 178,
+    "organizationType": "TAŞRA",
+    "city": "EDİRNE",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "EDİRNE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 179,
+    "organizationType": "TAŞRA",
+    "city": "EDİRNE",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "EDİRNE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 180,
+    "organizationType": "TAŞRA",
+    "city": "EDİRNE",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "EDİRNE İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 181,
+    "organizationType": "TAŞRA",
+    "city": "ERZİNCAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ERZİNCAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 182,
+    "organizationType": "TAŞRA",
+    "city": "ERZİNCAN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ERZİNCAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 183,
+    "organizationType": "TAŞRA",
+    "city": "ERZİNCAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ERZİNCAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 184,
+    "organizationType": "TAŞRA",
+    "city": "ERZİNCAN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ERZİNCAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 185,
+    "organizationType": "TAŞRA",
+    "city": "ERZİNCAN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ERZİNCAN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 186,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ERZURUM 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 187,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 188,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 189,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 190,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 191,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ERZURUM İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 192,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ERZURUM 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 193,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 194,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ERZURUM 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 195,
+    "organizationType": "TAŞRA",
+    "city": "ERZURUM",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ERZURUM YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 196,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ESKİŞEHİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 197,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ESKİŞEHİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 198,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ESKİŞEHİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 199,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ESKİŞEHİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 200,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ESKİŞEHİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 201,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ESKİŞEHİR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 202,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ESKİŞEHİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 203,
+    "organizationType": "TAŞRA",
+    "city": "ESKİŞEHİR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ESKİŞEHİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 204,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "GAZİANTEP BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 205,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": "ŞAHİNBEY",
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞAHİNBEY İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 206,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": "ŞEHİTKAMİL",
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞEHİTKAMİL İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 207,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "GAZİANTEP 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 208,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "GAZİANTEP YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 209,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": "ŞAHİNBEY",
+    "title": "PROGRAMCI",
+    "unit": "ŞAHİNBEY İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 210,
+    "organizationType": "TAŞRA",
+    "city": "GAZİANTEP",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "GAZİANTEP 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 211,
+    "organizationType": "TAŞRA",
+    "city": "GİRESUN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "GİRESUN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 212,
+    "organizationType": "TAŞRA",
+    "city": "GİRESUN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "GİRESUN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 213,
+    "organizationType": "TAŞRA",
+    "city": "GİRESUN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "GİRESUN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 214,
+    "organizationType": "TAŞRA",
+    "city": "GİRESUN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "GİRESUN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 215,
+    "organizationType": "TAŞRA",
+    "city": "GÜMÜŞHANE",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "GÜMÜŞHANE İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 216,
+    "organizationType": "TAŞRA",
+    "city": "GÜMÜŞHANE",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "GÜMÜŞHANE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 217,
+    "organizationType": "TAŞRA",
+    "city": "GÜMÜŞHANE",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "GÜMÜŞHANE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 218,
+    "organizationType": "TAŞRA",
+    "city": "GÜMÜŞHANE",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "GÜMÜŞHANE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 219,
+    "organizationType": "TAŞRA",
+    "city": "HAKKARİ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "HAKKARİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 220,
+    "organizationType": "TAŞRA",
+    "city": "HAKKARİ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "HAKKARİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 221,
+    "organizationType": "TAŞRA",
+    "city": "HAKKARİ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "HAKKARİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 222,
+    "organizationType": "TAŞRA",
+    "city": "HAKKARİ",
+    "district": "DERECİK",
+    "title": "PROGRAMCI",
+    "unit": "DERECİK İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 223,
+    "organizationType": "TAŞRA",
+    "city": "HAKKARİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "HAKKARİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 7,
+    "reserveQuota": 7
+  },
+  {
+    "id": 224,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "HATAY 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 225,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "HATAY BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 226,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "HATAY BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 227,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "HATAY YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 228,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "HATAY YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 229,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "HATAY YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 230,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "HATAY BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 231,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "HATAY İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 232,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "HATAY İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 233,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": "ANTAKYA",
+    "title": "PROGRAMCI",
+    "unit": "ANTAKYA İLÇE NÜFUS MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 234,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": "DEFNE",
+    "title": "PROGRAMCI",
+    "unit": "DEFNE İLÇE NÜFUS MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 235,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": "İSKENDERUN",
+    "title": "PROGRAMCI",
+    "unit": "İSKENDERUN İLÇE NÜFUS MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 236,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "HATAY İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 237,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "HATAY YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 238,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "HATAY 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 239,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "HATAY İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 240,
+    "organizationType": "TAŞRA",
+    "city": "HATAY",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "HATAY YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 241,
+    "organizationType": "TAŞRA",
+    "city": "IĞDIR",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "IĞDIR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 242,
+    "organizationType": "TAŞRA",
+    "city": "IĞDIR",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "IĞDIR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 243,
+    "organizationType": "TAŞRA",
+    "city": "IĞDIR",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "IĞDIR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 244,
+    "organizationType": "TAŞRA",
+    "city": "IĞDIR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "IĞDIR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 245,
+    "organizationType": "TAŞRA",
+    "city": "ISPARTA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ISPARTA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 246,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İSTANBUL 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 247,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İSTANBUL BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 248,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İSTANBUL İL SİVİL TOPLUMLA İLİŞKİLER MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 249,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "İSTANBUL BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 250,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 251,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "BAĞCILAR",
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "BAĞCILAR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 252,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "İSTANBUL 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 253,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 14,
+    "reserveQuota": 14
+  },
+  {
+    "id": 254,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 255,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "İSTANBUL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 256,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "İSTANBUL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 257,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "SOSYAL ÇALIŞMACI",
+    "unit": "İSTANBUL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 258,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "İSTANBUL BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 259,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "İSTANBUL İL SİVİL TOPLUMLA İLİŞKİLER MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 260,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 261,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "BAĞCILAR",
+    "title": "PROGRAMCI",
+    "unit": "BAĞCILAR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 262,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "FATİH",
+    "title": "PROGRAMCI",
+    "unit": "FATİH İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 263,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "KÜÇÜKÇEKMECE",
+    "title": "PROGRAMCI",
+    "unit": "KÜÇÜKÇEKMECE İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 264,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "MALTEPE",
+    "title": "PROGRAMCI",
+    "unit": "MALTEPE İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 265,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "PENDİK",
+    "title": "PROGRAMCI",
+    "unit": "PENDİK İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 266,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "SULTANGAZİ",
+    "title": "PROGRAMCI",
+    "unit": "SULTANGAZİ İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 267,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 7,
+    "reserveQuota": 7
+  },
+  {
+    "id": 268,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İSTANBUL 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 7,
+    "reserveQuota": 7
+  },
+  {
+    "id": 269,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İSTANBUL İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 270,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İSTANBUL İL SİVİL TOPLUMLA İLİŞKİLER MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 271,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İSTANBUL İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 272,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İSTANBUL YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 7,
+    "reserveQuota": 7
+  },
+  {
+    "id": 273,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "GAZİOSMANPAŞA",
+    "title": "TEKNİSYEN",
+    "unit": "GAZİOSMANPAŞA İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 274,
+    "organizationType": "TAŞRA",
+    "city": "İSTANBUL",
+    "district": "KAĞITHANE",
+    "title": "TEKNİSYEN",
+    "unit": "KAĞITHANE İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 275,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "İZMİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 276,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "İZMİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 277,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "İZMİR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 278,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "İZMİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 279,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "İZMİR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 280,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "İZMİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 281,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İZMİR İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 282,
+    "organizationType": "TAŞRA",
+    "city": "İZMİR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "İZMİR YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 283,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KAHRAMANMARAŞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 284,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KAHRAMANMARAŞ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 285,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "KAHRAMANMARAŞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 286,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "KAHRAMANMARAŞ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 287,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KAHRAMANMARAŞ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 288,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KAHRAMANMARAŞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 289,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KAHRAMANMARAŞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 290,
+    "organizationType": "TAŞRA",
+    "city": "KAHRAMANMARAŞ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KAHRAMANMARAŞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 291,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "KARABÜK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 292,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "KARABÜK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 293,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KARABÜK BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 294,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KARABÜK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 295,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KARABÜK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 296,
+    "organizationType": "TAŞRA",
+    "city": "KARABÜK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KARABÜK İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 297,
+    "organizationType": "TAŞRA",
+    "city": "KARAMAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KARAMAN 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 298,
+    "organizationType": "TAŞRA",
+    "city": "KARAMAN",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "KARAMAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 299,
+    "organizationType": "TAŞRA",
+    "city": "KARAMAN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KARAMAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 300,
+    "organizationType": "TAŞRA",
+    "city": "KARS",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KARS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 301,
+    "organizationType": "TAŞRA",
+    "city": "KARS",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KARS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 302,
+    "organizationType": "TAŞRA",
+    "city": "KASTAMONU",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "KASTAMONU BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 303,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KAYSERİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 304,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "KAYSERİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 305,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "KAYSERİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 306,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KAYSERİ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 307,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KAYSERİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 308,
+    "organizationType": "TAŞRA",
+    "city": "KAYSERİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KAYSERİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 309,
+    "organizationType": "TAŞRA",
+    "city": "KIRIKKALE",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KIRIKKALE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 310,
+    "organizationType": "TAŞRA",
+    "city": "KIRIKKALE",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KIRIKKALE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 311,
+    "organizationType": "TAŞRA",
+    "city": "KIRKLARELİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KIRKLARELİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 312,
+    "organizationType": "TAŞRA",
+    "city": "KIRKLARELİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KIRKLARELİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 313,
+    "organizationType": "TAŞRA",
+    "city": "KIRŞEHİR",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KIRŞEHİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 314,
+    "organizationType": "TAŞRA",
+    "city": "KIRŞEHİR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KIRŞEHİR İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 315,
+    "organizationType": "TAŞRA",
+    "city": "KIRŞEHİR",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KIRŞEHİR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 316,
+    "organizationType": "TAŞRA",
+    "city": "KİLİS",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KİLİS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 317,
+    "organizationType": "TAŞRA",
+    "city": "KİLİS",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "KİLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 318,
+    "organizationType": "TAŞRA",
+    "city": "KİLİS",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "KİLİS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 319,
+    "organizationType": "TAŞRA",
+    "city": "KİLİS",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KİLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 320,
+    "organizationType": "TAŞRA",
+    "city": "KİLİS",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KİLİS 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 321,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KOCAELİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 322,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "KOCAELİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 323,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "KOCAELİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 324,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KOCAELİ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 325,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KOCAELİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 326,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KOCAELİ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 327,
+    "organizationType": "TAŞRA",
+    "city": "KOCAELİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KOCAELİ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 328,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "KONYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 329,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "KONYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 330,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "KONYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 331,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": "KARATAY",
+    "title": "PROGRAMCI",
+    "unit": "KARATAY İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 332,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": "MERAM",
+    "title": "PROGRAMCI",
+    "unit": "MERAM İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 333,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": "SELÇUKLU",
+    "title": "PROGRAMCI",
+    "unit": "SELÇUKLU İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 334,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KONYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 335,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "KONYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 336,
+    "organizationType": "TAŞRA",
+    "city": "KONYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KONYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 337,
+    "organizationType": "TAŞRA",
+    "city": "KÜTAHYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "KÜTAHYA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 338,
+    "organizationType": "TAŞRA",
+    "city": "KÜTAHYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "KÜTAHYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 339,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "MALATYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 340,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "MALATYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 341,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "MALATYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 342,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "MALATYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 343,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MALATYA İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 344,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MALATYA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 345,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MALATYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 346,
+    "organizationType": "TAŞRA",
+    "city": "MALATYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MALATYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 347,
+    "organizationType": "TAŞRA",
+    "city": "MANİSA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "MANİSA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 348,
+    "organizationType": "TAŞRA",
+    "city": "MANİSA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "MANİSA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 349,
+    "organizationType": "TAŞRA",
+    "city": "MANİSA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MANİSA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 350,
+    "organizationType": "TAŞRA",
+    "city": "MANİSA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MANİSA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 351,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "MARDİN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 352,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 353,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 354,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 355,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 356,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MARDİN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 357,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 358,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MARDİN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 359,
+    "organizationType": "TAŞRA",
+    "city": "MARDİN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MARDİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 360,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "MERSİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 361,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "MERSİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 362,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "MERSİN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 363,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MERSİN İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 364,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MERSİN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 365,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "ANAMUR",
+    "title": "PROGRAMCI",
+    "unit": "ANAMUR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 366,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "TARSUS",
+    "title": "PROGRAMCI",
+    "unit": "TARSUS İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 367,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MERSİN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 368,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "TARSUS",
+    "title": "TEKNİKER",
+    "unit": "TARSUS İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 369,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "ANAMUR",
+    "title": "TEKNİSYEN",
+    "unit": "ANAMUR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 370,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "MEZİTLİ",
+    "title": "TEKNİSYEN",
+    "unit": "MEZİTLİ İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 371,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "TOROSLAR",
+    "title": "TEKNİSYEN",
+    "unit": "TOROSLAR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 372,
+    "organizationType": "TAŞRA",
+    "city": "MERSİN",
+    "district": "YENİŞEHİR",
+    "title": "TEKNİSYEN",
+    "unit": "YENİŞEHİR İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 373,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "MUĞLA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 374,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "MUĞLA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 375,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MUĞLA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 376,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "MUĞLA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 377,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MUĞLA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 378,
+    "organizationType": "TAŞRA",
+    "city": "MUĞLA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MUĞLA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 379,
+    "organizationType": "TAŞRA",
+    "city": "MUŞ",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "MUŞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 380,
+    "organizationType": "TAŞRA",
+    "city": "MUŞ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "MUŞ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 381,
+    "organizationType": "TAŞRA",
+    "city": "MUŞ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "MUŞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 382,
+    "organizationType": "TAŞRA",
+    "city": "MUŞ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MUŞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 383,
+    "organizationType": "TAŞRA",
+    "city": "MUŞ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "MUŞ İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 384,
+    "organizationType": "TAŞRA",
+    "city": "NEVŞEHİR",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "NEVŞEHİR BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 385,
+    "organizationType": "TAŞRA",
+    "city": "NEVŞEHİR",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "NEVŞEHİR 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 386,
+    "organizationType": "TAŞRA",
+    "city": "NİĞDE",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "NİĞDE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 387,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": "ALTINORDU",
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ALTINORDU İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 388,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ORDU YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 389,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ORDU YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 390,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ORDU 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 391,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ORDU İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 392,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ORDU YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 393,
+    "organizationType": "TAŞRA",
+    "city": "ORDU",
+    "district": "ÇAYBAŞI",
+    "title": "TEKNİSYEN",
+    "unit": "ÇAYBAŞI İLÇE YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 394,
+    "organizationType": "TAŞRA",
+    "city": "OSMANİYE",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "OSMANİYE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 395,
+    "organizationType": "TAŞRA",
+    "city": "OSMANİYE",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "OSMANİYE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 396,
+    "organizationType": "TAŞRA",
+    "city": "OSMANİYE",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "OSMANİYE BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 397,
+    "organizationType": "TAŞRA",
+    "city": "RİZE",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "RİZE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 398,
+    "organizationType": "TAŞRA",
+    "city": "RİZE",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "RİZE İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 399,
+    "organizationType": "TAŞRA",
+    "city": "RİZE",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "RİZE 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 400,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SAKARYA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 401,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 402,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 403,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 404,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 405,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "SAKARYA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 406,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 407,
+    "organizationType": "TAŞRA",
+    "city": "SAKARYA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "SAKARYA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 408,
+    "organizationType": "TAŞRA",
+    "city": "SAMSUN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SAMSUN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 409,
+    "organizationType": "TAŞRA",
+    "city": "SAMSUN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "SAMSUN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 410,
+    "organizationType": "TAŞRA",
+    "city": "SAMSUN",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "SAMSUN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 411,
+    "organizationType": "TAŞRA",
+    "city": "SAMSUN",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "SAMSUN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 412,
+    "organizationType": "TAŞRA",
+    "city": "SAMSUN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "SAMSUN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 413,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SİİRT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 414,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "SİİRT İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 415,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "SİİRT İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 416,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "SİİRT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 417,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "SİİRT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 418,
+    "organizationType": "TAŞRA",
+    "city": "SİİRT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "SİİRT İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 419,
+    "organizationType": "TAŞRA",
+    "city": "SİNOP",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SİNOP BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 420,
+    "organizationType": "TAŞRA",
+    "city": "SİNOP",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "SİNOP 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 421,
+    "organizationType": "TAŞRA",
+    "city": "SİVAS",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "SİVAS BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 422,
+    "organizationType": "TAŞRA",
+    "city": "SİVAS",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "SİVAS İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 423,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞANLIURFA 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 424,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞANLIURFA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 425,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 426,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 427,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 428,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 429,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "ŞANLIURFA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 430,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "SOSYAL ÇALIŞMACI",
+    "unit": "ŞANLIURFA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 431,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ŞANLIURFA BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 432,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ŞANLIURFA İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 433,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 434,
+    "organizationType": "TAŞRA",
+    "city": "ŞANLIURFA",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ŞANLIURFA YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 435,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ŞIRNAK BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 436,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "ŞIRNAK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 437,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "ŞIRNAK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 438,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ŞIRNAK BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 439,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "ŞIRNAK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 440,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ŞIRNAK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 5,
+    "reserveQuota": 5
+  },
+  {
+    "id": 441,
+    "organizationType": "TAŞRA",
+    "city": "ŞIRNAK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ŞIRNAK İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 442,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "TEKİRDAĞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 443,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "TEKİRDAĞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 444,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "TEKİRDAĞ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 445,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "TEKİRDAĞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 446,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TEKİRDAĞ 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 447,
+    "organizationType": "TAŞRA",
+    "city": "TEKİRDAĞ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TEKİRDAĞ YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 448,
+    "organizationType": "TAŞRA",
+    "city": "TOKAT",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "TOKAT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 449,
+    "organizationType": "TAŞRA",
+    "city": "TOKAT",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "TOKAT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 450,
+    "organizationType": "TAŞRA",
+    "city": "TOKAT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TOKAT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 451,
+    "organizationType": "TAŞRA",
+    "city": "TOKAT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TOKAT İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 452,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "TRABZON BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 453,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "TRABZON 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 454,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "TRABZON BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 455,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "TRABZON YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 456,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "TRABZON YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 457,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "TRABZON YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 458,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "TRABZON İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 459,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "TRABZON İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 460,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "TRABZON YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 461,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TRABZON İL NÜFUS VE VATANDAŞLIK MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 462,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TRABZON İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 463,
+    "organizationType": "TAŞRA",
+    "city": "TRABZON",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TRABZON YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 464,
+    "organizationType": "TAŞRA",
+    "city": "TUNCELİ",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "TUNCELİ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 465,
+    "organizationType": "TAŞRA",
+    "city": "TUNCELİ",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "TUNCELİ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 466,
+    "organizationType": "TAŞRA",
+    "city": "TUNCELİ",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "TUNCELİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 467,
+    "organizationType": "TAŞRA",
+    "city": "TUNCELİ",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "TUNCELİ BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 468,
+    "organizationType": "TAŞRA",
+    "city": "TUNCELİ",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "TUNCELİ İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 469,
+    "organizationType": "TAŞRA",
+    "city": "UŞAK",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "UŞAK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 470,
+    "organizationType": "TAŞRA",
+    "city": "UŞAK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "UŞAK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 3,
+    "reserveQuota": 3
+  },
+  {
+    "id": 471,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "VAN BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 472,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 473,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 474,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "İNŞAAT MÜHENDİSİ",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 475,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "MİMAR",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 476,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "PSİKOLOG",
+    "unit": "VAN İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 477,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "TEKNİKER",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 4,
+    "reserveQuota": 4
+  },
+  {
+    "id": 478,
+    "organizationType": "TAŞRA",
+    "city": "VAN",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "VAN YATIRIM İZLEME VE KOORDİNASYON BAŞKANLIĞI",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 479,
+    "organizationType": "TAŞRA",
+    "city": "YOZGAT",
+    "district": null,
+    "title": "ELEKTRİK - ELEKTRONİK MÜHENDİSİ",
+    "unit": "YOZGAT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 480,
+    "organizationType": "TAŞRA",
+    "city": "YOZGAT",
+    "district": null,
+    "title": "PROGRAMCI",
+    "unit": "YOZGAT BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 481,
+    "organizationType": "TAŞRA",
+    "city": "YOZGAT",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "YOZGAT 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 2,
+    "reserveQuota": 2
+  },
+  {
+    "id": 482,
+    "organizationType": "TAŞRA",
+    "city": "ZONGULDAK",
+    "district": null,
+    "title": "BİLGİSAYAR MÜHENDİSİ",
+    "unit": "ZONGULDAK BİLGİ İŞLEM ŞUBE MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 483,
+    "organizationType": "TAŞRA",
+    "city": "ZONGULDAK",
+    "district": null,
+    "title": "AVUKAT",
+    "unit": "ZONGULDAK İL YAZI İŞLERİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  },
+  {
+    "id": 484,
+    "organizationType": "TAŞRA",
+    "city": "ZONGULDAK",
+    "district": null,
+    "title": "TEKNİSYEN",
+    "unit": "ZONGULDAK 112 ACİL ÇAĞRI MERKEZİ MÜDÜRLÜĞÜ",
+    "quota": 1,
+    "reserveQuota": 1
+  }
+]

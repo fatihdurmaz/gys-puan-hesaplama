@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"/>
+<link rel="icon" type="image/png" href="/src/assets/icisleri.png"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#1944a5"/>
+<meta name="description" content="GYS İçişleri tercih robotu. Unvanınızı ve puanınızı girin, kadroları sıralayın, sisteme girenler arasındaki tahmini yerinizi görün."/>
+<title>Tercih Robotu | GYS İçişleri Mobil</title>
+</head>
+<body>
+<header class="header"><a class="brand" href="./"><img class="brand-icon" src="/src/assets/icisleri.png" alt="" width="48" height="48"><strong>GYS İçişleri Mobil</strong></a></header>
+<main class="tercih">
+<div class="page-title"><h1>Tercih robotu</h1><p>Puanınızı girin, kadroları istediğiniz sırayla ekleyin. Sisteme giren adaylar arasındaki yerinizi görün.</p></div>
+
+<section id="sonuc" class="card" aria-live="polite" hidden></section>
+
+<form id="form" novalidate>
+<section class="card">
+<h2>Bilgileriniz</h2>
+<div class="fields">
+<label>Sınav türü<select id="sinav"><option value="gys">Görevde Yükselme</option><option value="ud">Unvan Değişikliği</option></select></label>
+<label>Unvan<select id="unvan"><option value="">Kadrolar yükleniyor…</option></select></label>
+<label>Puan<input id="puan" type="text" inputmode="decimal" placeholder="Örneğin 78,75" autocomplete="off"></label>
+</div>
+</section>
+
+<div class="columns">
+<section class="card"><div class="card-head"><h2>Kadrolar</h2><span id="kadro-ozet" class="muted"></span></div>
+<div class="filters"><select id="il" aria-label="İl"><option value="">Tüm iller</option></select><input id="ara" type="search" placeholder="İlçe veya birim ara" aria-label="İlçe veya birim ara"></div>
+<ul id="kadrolar" class="rows"></ul>
+<button id="daha" type="button" class="secondary" hidden>Daha fazla göster</button></section>
+<section class="card"><div class="card-head"><h2>Tercihlerim</h2><span id="tercih-ozet" class="muted"></span></div>
+<ol id="tercihler" class="rows"></ol></section>
+</div>
+
+<div class="save"><p id="hata" class="error" role="alert" hidden></p><button id="kaydet" class="primary">Kaydet ve sıramı gör</button>
+<p class="muted">Ad, T.C. kimlik veya sicil numarası istenmez. Puanınız ve tercihleriniz kaydedilir, IP adresinizin yalnızca özeti tutulur. Diğer adaylar sadece aday numaranızı, puanınızı ve yerleşip yerleşmediğinizi görür.</p></div>
+</form>
+
+<form id="kod-form" class="card code-form"><label for="kod">Daha önce kaydettiyseniz tercih kodunuzu girin</label><div><input id="kod" placeholder="XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters"><button class="secondary">Kaydımı aç</button></div><p id="kod-hata" class="error" role="alert" hidden></p></form>
+<p class="disclaimer">Sonuçlar yalnızca bu sisteme giren adayların beyanına dayanan bir tahmindir; resmî yerleştirme sonucu değildir.</p>
+</main>
+<script type="module" src="/src/tercih.js"></script>
+</body>
+</html>

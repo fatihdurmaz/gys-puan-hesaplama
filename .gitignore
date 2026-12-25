@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Tercih robotu: yerel veriler ve panel şifresi
+.yerel-veri
+public/tercih-ayar.php
+public/tercih-veri

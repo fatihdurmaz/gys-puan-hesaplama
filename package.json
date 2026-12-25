@@ -6,13 +6,15 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "php": "TERCIH_VERI=.yerel-veri php -S 127.0.0.1:8000 -t public",
+    "panel-sifre": "php scripts/panel-sifre.php"
   },
   "devDependencies": {
-    "vite": "^8.3.0"
+    "vite": "^8.4.6"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
