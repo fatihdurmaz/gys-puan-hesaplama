@@ -72,7 +72,8 @@ function kaydet(array $istek): array
             ->execute([$sinav, $unvan, $puan, $tercihler, time(), $aday['id']]);
         return ['kod' => $istek['kod']] + sonuc(adayBul($istek['kod']));
     }
-    $ip = hash('sha256', 'gys-tercih|' . ($_SERVER['REMOTE_ADDR'] ?? ''));
+    // Site Cloudflare arkasında; REMOTE_ADDR adayın değil Cloudflare'in adresi olabilir.
+    $ip = hash('sha256', 'gys-tercih|' . ($_SERVER['HTTP_CF_CONNECTING_IP'] ?? $_SERVER['REMOTE_ADDR'] ?? ''));
     $kod = kodUret();
     $db->exec('BEGIN IMMEDIATE');
     try {
