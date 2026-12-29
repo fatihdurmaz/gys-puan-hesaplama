@@ -8,6 +8,8 @@ header('Cache-Control: no-store');
 
 // Daha az adayın seçtiği kadroda taban puan, kişiyi ele verebileceği için herkese açık özette gizlenir.
 const TABAN_ICIN_EN_AZ_ADAY = 3;
+// Birkaç adaylı unvanda özet, tek bir kişinin tercih listesini açığa çıkarır.
+const OZET_ICIN_EN_AZ_ADAY = 5;
 
 final class GecersizIstek extends Exception {}
 
@@ -144,10 +146,10 @@ function sonuc(array $aday): array
     ];
 }
 
-/** Kaydı olan unvanlar ve aday sayıları. */
+/** Herkese açık özeti gösterilebilen unvanlar ve aday sayıları. */
 function gruplar(): array
 {
-    return veritabani()->query('SELECT sinav, unvan, COUNT(*) AS aday FROM aday GROUP BY sinav, unvan ORDER BY aday DESC, unvan')->fetchAll();
+    return veritabani()->query('SELECT sinav, unvan, COUNT(*) AS aday FROM aday GROUP BY sinav, unvan HAVING COUNT(*) >= ' . OZET_ICIN_EN_AZ_ADAY . ' ORDER BY aday DESC, unvan')->fetchAll();
 }
 
 /** Bir unvanda tercih edilen kadroların herkese açık özeti; tek tek aday bilgisi içermez. */
@@ -158,6 +160,9 @@ function ozet(mixed $sinav, mixed $unvan): array
     }
     $kadrolar = kadrolar($sinav);
     $adaylar = adaylar($sinav, $unvan);
+    if (count($adaylar) < OZET_ICIN_EN_AZ_ADAY) {
+        throw new GecersizIstek('Bu unvanda özet için henüz yeterli aday yok.');
+    }
     $yerlesim = yerlestir($adaylar, $kadrolar);
     $sayilar = array_count_values(array_merge([], ...array_column($adaylar, 'tercihler')));
     arsort($sayilar);
