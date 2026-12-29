@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "php": "TERCIH_VERI=\"$PWD/.yerel-veri\" php -S 127.0.0.1:8000 -t public",
-    "panel-sifre": "php scripts/panel-sifre.php"
+    "panel-sifre": "php scripts/panel-sifre.php",
+    "ornek-veri": "php scripts/ornek-veri.php"
   },
   "devDependencies": {
     "vite": "^8.4.6"
