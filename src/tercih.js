@@ -2,6 +2,7 @@ import './style.css'
 import './tercih.css'
 import { developerCredit } from './credit.js'
 import { pageTabs } from './tabs.js'
+import { mulakatimBanner } from './mulakatim.js'
 
 const SINIR = 30
 const SAYFA = 60
@@ -19,6 +20,7 @@ const depo = {
 
 $('.header').insertAdjacentHTML('beforeend', developerCredit)
 $('.header').insertAdjacentHTML('afterend', pageTabs('./tercih.html'))
+$('#kod-form').insertAdjacentHTML('afterend', mulakatimBanner)
 
 const kadroBellegi = {}
 let kadrolar = new Map()

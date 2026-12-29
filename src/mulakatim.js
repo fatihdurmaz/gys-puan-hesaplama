@@ -1,0 +1,7 @@
+// Mülakatım app banner shared by the calculator and preference pages.
+import './mulakatim.css'
+import appIcon from './assets/mulakatim.webp'
+import screen from './assets/mulakatim-ekran.webp'
+
+const url = 'https://apps.apple.com/tr/app/m%C3%BCl%C3%A2kat%C4%B1m/id6843747060'
+export const mulakatimBanner = `<a class="mulakatim" href="${url}" target="_blank" rel="noopener noreferrer"><div class="mulakatim-copy"><div class="mulakatim-name"><img src="${appIcon}" alt="" width="48" height="48"><strong>Mülakatım</strong></div><h2>Sıra mülakatta mı?</h2><p>Mülakat ve sözlü sınavlara hazırlananlar için geliştirildi. Bilgi kartlarıyla öğrenin, sorularla pekiştirin, mülakat simülasyonunda süreye karşı kendinizi deneyin.</p><div class="mulakatim-action"><span class="mulakatim-cta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c.02 3.23 2.83 4.3 2.86 4.32-.02.07-.45 1.54-1.48 3.06-.9 1.31-1.84 2.62-3.31 2.65-1.45.03-1.92-.85-3.58-.85-1.65 0-2.17.82-3.55.88-1.42.05-2.5-1.42-3.41-2.72C2.72 17.22 1.3 12.36 3.2 9.07a5.3 5.3 0 0 1 4.5-2.72c1.41-.03 2.74.95 3.6.95.87 0 2.48-1.18 4.17-1.01.71.03 2.71.29 4 2.18-.1.06-2.39 1.39-2.42 4.07ZM14.32 4.5c.76-.92 1.28-2.21 1.14-3.5-1.1.05-2.44.73-3.23 1.65-.71.81-1.34 2.12-1.17 3.37 1.23.09 2.48-.62 3.26-1.52Z"/></svg>App Store'dan ücretsiz indir</span><small>iPhone ve iPad için</small></div></div><div class="mulakatim-phone" aria-hidden="true"><img src="${screen}" alt="" width="560" height="783" loading="lazy"></div></a>`

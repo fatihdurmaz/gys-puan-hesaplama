@@ -1,0 +1,10 @@
+.mulakatim{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;margin:24px 0;padding:0 56px 0 34px;overflow:hidden;border-radius:18px;color:#fff;background:linear-gradient(150deg,#0b2341,#123a70);box-shadow:0 12px 30px #0b234129}
+.mulakatim-copy{align-self:center;padding:32px 0}
+.mulakatim-name{display:flex;align-items:center;gap:12px;font-size:18px}.mulakatim-name img{width:48px;height:48px;border-radius:11px;box-shadow:0 0 0 1px #ffffff2e}
+.mulakatim h2{margin:18px 0 0;font-size:28px;line-height:1.25;font-weight:700;letter-spacing:-.6px}
+.mulakatim p{max-width:500px;margin:10px 0 22px;font-size:15px;line-height:1.6;color:#d3dff0}
+.mulakatim-action{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px}.mulakatim-action small{font-size:13px;color:#d3dff0}
+.mulakatim-cta{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:10px;background:#f2b640;color:#0b2341;font-size:15px;font-weight:650;transition:background .2s}.mulakatim-cta svg{width:20px;height:20px;flex-shrink:0}.mulakatim:hover .mulakatim-cta{background:#ffc95e}
+/* The phone is taller than the banner on purpose; its lower edge is clipped. */
+.mulakatim-phone{height:300px;margin-top:32px;padding:7px 7px 0;border-radius:40px 40px 0 0;background:#060a12;box-shadow:0 0 0 1px #ffffff3d,0 16px 36px #0006;overflow:hidden}.mulakatim-phone img{display:block;width:100%;height:auto;border-radius:34px 34px 0 0}
+@media(max-width:800px){.mulakatim{grid-template-columns:minmax(0,1fr);gap:0;padding:0 22px}.mulakatim-copy{padding:24px 0 0}.mulakatim h2{font-size:24px}.mulakatim-phone{width:230px;height:210px;margin:26px auto 0}}
