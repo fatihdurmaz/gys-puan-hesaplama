@@ -6,6 +6,9 @@ require __DIR__ . '/tercih-ortak.php';
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
+// Daha az adayın seçtiği kadroda taban puan, kişiyi ele verebileceği için herkese açık özette gizlenir.
+const TABAN_ICIN_EN_AZ_ADAY = 3;
+
 final class GecersizIstek extends Exception {}
 
 function kodOzeti(mixed $kod): string
@@ -141,6 +144,46 @@ function sonuc(array $aday): array
     ];
 }
 
+/** Kaydı olan unvanlar ve aday sayıları. */
+function gruplar(): array
+{
+    return veritabani()->query('SELECT sinav, unvan, COUNT(*) AS aday FROM aday GROUP BY sinav, unvan ORDER BY aday DESC, unvan')->fetchAll();
+}
+
+/** Bir unvanda tercih edilen kadroların herkese açık özeti; tek tek aday bilgisi içermez. */
+function ozet(mixed $sinav, mixed $unvan): array
+{
+    if (!in_array($sinav, ['gys', 'ud'], true) || !is_string($unvan)) {
+        throw new GecersizIstek('Sınav türünü ve unvanı seçin.');
+    }
+    $kadrolar = kadrolar($sinav);
+    $adaylar = adaylar($sinav, $unvan);
+    $yerlesim = yerlestir($adaylar, $kadrolar);
+    $sayilar = array_count_values(array_merge([], ...array_column($adaylar, 'tercihler')));
+    arsort($sayilar);
+    $satirlar = [];
+    foreach ($sayilar as $id => $tercihEden) {
+        if (!isset($kadrolar[$id])) {
+            continue;
+        }
+        $kadro = $kadrolar[$id];
+        $yerlesen = $yerlesim['dolu'][$id] ?? 0;
+        $doldu = $yerlesen >= $kadro['quota'];
+        $gizli = $doldu && $tercihEden < TABAN_ICIN_EN_AZ_ADAY;
+        $satirlar[] = [
+            'il' => $kadro['city'],
+            'ilce' => $kadro['district'],
+            'birim' => $kadro['unit'],
+            'kontenjan' => $kadro['quota'],
+            'tercihEden' => $tercihEden,
+            'yerlesen' => $yerlesen,
+            'taban' => $doldu && !$gizli ? $yerlesim['taban'][$id] / 100 : null,
+            'tabanGizli' => $gizli,
+        ];
+    }
+    return ['kadrolar' => $satirlar];
+}
+
 try {
     if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
         header('Allow: POST');
@@ -156,6 +199,12 @@ try {
             break;
         case 'getir':
             $yanit = sonuc(adayBul($istek['kod'] ?? null));
+            break;
+        case 'gruplar':
+            $yanit = ['gruplar' => gruplar()];
+            break;
+        case 'ozet':
+            $yanit = ozet($istek['sinav'] ?? null, $istek['unvan'] ?? null);
             break;
         case 'sil':
             veritabani()->prepare('DELETE FROM aday WHERE id = ?')->execute([adayBul($istek['kod'] ?? null)['id']]);

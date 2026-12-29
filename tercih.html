@@ -12,7 +12,7 @@
 <body>
 <header class="header"><a class="brand" href="./"><img class="brand-icon" src="/src/assets/icisleri.png" alt="" width="48" height="48"><strong>GYS İçişleri Mobil</strong></a></header>
 <main class="tercih">
-<div class="page-title"><h1>Tercih robotu</h1><p>Puanınızı girin, kadroları istediğiniz sırayla ekleyin. Sisteme giren adaylar arasındaki yerinizi görün.</p></div>
+<div class="page-title"><h1>Tercih robotu</h1><p>Puanınızı girin, kadroları istediğiniz sırayla ekleyin. Sisteme giren adaylar arasındaki yerinizi görün.</p><a class="to-summary" href="#yapilan-tercihler">Kayıt olmadan yapılan tercihleri gör ↓</a></div>
 
 <section id="sonuc" class="card" aria-live="polite" hidden></section>
 
@@ -36,10 +36,16 @@
 </div>
 
 <div class="save"><p id="hata" class="error" role="alert" hidden></p><button id="kaydet" class="primary">Kaydet ve sıramı gör</button>
-<p class="muted">Ad, T.C. kimlik veya sicil numarası istenmez. Puanınız ve tercihleriniz kaydedilir, IP adresinizin yalnızca özeti tutulur. Diğer adaylar sadece aday numaranızı, puanınızı ve yerleşip yerleşmediğinizi görür.</p></div>
+<p class="muted">Ad, T.C. kimlik veya sicil numarası istenmez. Puanınız ve tercihleriniz kaydedilir, IP adresinizin yalnızca özeti tutulur. Diğer adaylar sadece aday numaranızı, puanınızı ve yerleşip yerleşmediğinizi görür. Kadroların kaç kişi tarafından tercih edildiği ve taban puanı, isim ve aday numarası olmadan herkese açık gösterilir.</p></div>
 </form>
 
 <form id="kod-form" class="card code-form"><label for="kod">Daha önce kaydettiyseniz tercih kodunuzu girin</label><div><input id="kod" placeholder="XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters"><button class="secondary">Kaydımı aç</button></div><p id="kod-hata" class="error" role="alert" hidden></p></form>
+<section id="yapilan-tercihler" class="card">
+<div class="card-head"><h2>Yapılan tercihler</h2><span id="ozet-sayi" class="muted"></span></div>
+<div class="filters"><select id="ozet-unvan" aria-label="Unvan"></select><input id="ozet-ara" type="search" placeholder="İl, ilçe veya birim ara" aria-label="Yapılan tercihlerde ara"></div>
+<div id="ozet-liste"><p class="muted">Yükleniyor…</p></div>
+<button id="ozet-daha" type="button" class="secondary" hidden>Daha fazla göster</button>
+</section>
 <p class="disclaimer">Sonuçlar yalnızca bu sisteme giren adayların beyanına dayanan bir tahmindir; resmî yerleştirme sonucu değildir.</p>
 </main>
 <script type="module" src="/src/tercih.js"></script>

@@ -180,6 +180,7 @@ $('#form').addEventListener('submit', async e => {
     depo.sil('tercih-taslak')
     await formuDoldur(sonuc)
     sonucuCiz(sonuc)
+    ozetiYenile()
     $('#sonuc').scrollIntoView({ block: 'start' })
   } catch (hata) {
     if (hata.durum === 404 && kod) {
@@ -204,10 +205,64 @@ $('#sonuc').addEventListener('click', async e => {
     depo.sil('tercih-kod')
     $('#sonuc').hidden = true
     $('#kod-form').hidden = false
+    ozetiYenile()
     ciz()
     taslakYaz()
   } catch (hata) { hataGoster('#hata', hata.message) }
 })
+
+// Yapılan tercihler: formdan bağımsızdır, kayıt gerektirmez.
+const OZET_SAYFA = 20
+let ozetGruplari = []
+let ozetKadrolari = []
+let ozetGosterilen = OZET_SAYFA
+
+function ozetiCiz() {
+  const aranan = buyuk($('#ozet-ara').value.trim())
+  const uygun = ozetKadrolari.filter(k => !aranan || buyuk(`${k.il} ${k.ilce ?? ''} ${k.birim}`).includes(aranan))
+  $('#ozet-sayi').textContent = `${uygun.length.toLocaleString('tr-TR')} kadro yeri`
+  $('#ozet-liste').innerHTML = uygun.length ? `<div class="table-wrap"><table><thead><tr><th>Kadro</th><th>Tercih eden</th><th>Dolan</th><th>Taban puan</th></tr></thead><tbody>${uygun.slice(0, ozetGosterilen).map(k => `<tr><td><div class="row-text"><strong>${kacis(k.birim)}</strong><span>${kacis([k.il, k.ilce].filter(Boolean).join(' / '))}</span></div></td><td>${k.tercihEden}</td><td>${k.yerlesen} / ${k.kontenjan}</td><td>${k.tabanGizli ? 'Gizli' : k.taban === null ? 'Dolmadı' : puanYaz(k.taban)}</td></tr>`).join('')}</tbody></table></div>${uygun.some(k => k.tabanGizli) ? '<p class="muted">3\'ten az adayın tercih ettiği kadrolarda gizlilik için taban puan gösterilmez.</p>' : ''}` : '<p class="muted">Aramanıza uyan tercih yok.</p>'
+  $('#ozet-daha').hidden = uygun.length <= ozetGosterilen
+}
+
+async function ozetiYukle() {
+  const secilen = $('#ozet-unvan').value
+  const grup = ozetGruplari[secilen]
+  try {
+    const { kadrolar: liste } = await api({ islem: 'ozet', sinav: grup.sinav, unvan: grup.unvan })
+    if ($('#ozet-unvan').value !== secilen) return
+    ozetKadrolari = liste
+    ozetGosterilen = OZET_SAYFA
+    ozetiCiz()
+  } catch (hata) { $('#ozet-liste').innerHTML = `<p class="error" role="alert">${kacis(hata.message)}</p>` }
+}
+
+// Kayıt eklenince veya silinince seçili unvan korunarak yenilenir.
+async function ozetiYenile() {
+  const onceki = ozetGruplari[$('#ozet-unvan').value]
+  try {
+    ozetGruplari = (await api({ islem: 'gruplar' })).gruplar
+  } catch (hata) {
+    $('#ozet-liste').innerHTML = `<p class="error" role="alert">${kacis(hata.message)}</p>`
+    return
+  }
+  const bos = !ozetGruplari.length
+  $('#yapilan-tercihler .filters').hidden = bos
+  if (bos) {
+    $('#ozet-sayi').textContent = ''
+    $('#ozet-daha').hidden = true
+    $('#ozet-liste').innerHTML = '<p class="muted">Henüz tercih yapan yok.</p>'
+    return
+  }
+  $('#ozet-unvan').innerHTML = ozetGruplari.map((g, i) => `<option value="${i}">${g.sinav === 'gys' ? 'GYS' : 'UD'} · ${kacis(g.unvan)} (${g.aday} aday)</option>`).join('')
+  $('#ozet-unvan').value = Math.max(0, ozetGruplari.findIndex(g => g.sinav === onceki?.sinav && g.unvan === onceki?.unvan))
+  await ozetiYukle()
+}
+
+$('#ozet-unvan').addEventListener('change', () => { $('#ozet-ara').value = ''; ozetiYukle() })
+$('#ozet-ara').addEventListener('input', () => { ozetGosterilen = OZET_SAYFA; ozetiCiz() })
+$('#ozet-daha').addEventListener('click', () => { ozetGosterilen += OZET_SAYFA; ozetiCiz() })
+ozetiYenile()
 
 async function basla() {
   const adres = new URLSearchParams(location.search)
